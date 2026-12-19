@@ -3,7 +3,7 @@
   "generatedFrom": "Assets/_Project/ScriptableObjects/SO_GachaConfig.asset",
   "probabilityBasis": "single_pull_base",
   "roundingNotice": "화면 표시 과정에서 소수점 아래가 반올림될 수 있습니다.",
-  "conditionalNotice": "10회 보장, 천장 및 같은 10회 소환 안의 중복 제한이 발동하면 후속 슬롯의 실제 확률이 달라질 수 있습니다.",
+  "conditionalNotice": "10회 보장, 천장 및 같은 10회 소환 안의 중복 제한이 발동하면 후속 슬롯의 실제 확률이 달라질 수 있습니다. 영웅 천장과 전설 천장은 해당 등급을 마지막으로 얻은 뒤의 횟수이며, 전설을 얻어도 영웅 천장은 초기화되지 않습니다. 교습 단계의 첫 기본 소환 1회는 아직 없는 방출기 노드 1종이 확정됩니다.",
   "banners": [
     {
       "bannerId": "standard",
@@ -61,7 +61,10 @@
         {"nodeId":"antenna","displayName":"Antenna","rarity":"Hero","percent":2,"featured":false},
         {"nodeId":"overload","displayName":"Overload","rarity":"Hero","percent":2,"featured":false},
         {"nodeId":"pierce","displayName":"Pierce","rarity":"Hero","percent":2,"featured":false},
-        {"nodeId":"overdrive_exe","displayName":"Overdrive.EXE","rarity":"Legendary","percent":3,"featured":false}
+        {"nodeId":"firewall_exe","displayName":"Firewall.EXE","rarity":"Legendary","percent":0.75,"featured":false},
+        {"nodeId":"oscillator_exe","displayName":"Oscillator.EXE","rarity":"Legendary","percent":0.75,"featured":false},
+        {"nodeId":"overdrive_exe","displayName":"Overdrive.EXE","rarity":"Legendary","percent":0.75,"featured":false},
+        {"nodeId":"reactor_exe","displayName":"Reactor.EXE","rarity":"Legendary","percent":0.75,"featured":false}
       ]
     },
     {
@@ -70,8 +73,8 @@
       "currency": "Core",
       "singleCost": 30,
       "tenCost": 270,
-      "availableFromUnixSeconds": 1785542400,
-      "availableUntilUnixSeconds": 1788220800,
+      "availableFromUnixSeconds": 0,
+      "availableUntilUnixSeconds": 0,
       "rarePityThreshold": 0,
       "heroPityThreshold": 60,
       "legendaryPityThreshold": 80,
